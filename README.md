@@ -45,3 +45,7 @@ This project analyses sales transaction data using Microsoft Excel to evaluate p
 
 ## Skills Demonstrated
 Data cleaning, Excel formulas, SUMIF, SUMIFS, COUNTIF, INDEX/MATCH, PivotTables, data visualization, dashboard development, and business insights.
+
+## Dashboard Preview
+
+![Excel Sales Dashboard](sales-dashboard.png)
